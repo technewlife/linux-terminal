@@ -24,7 +24,7 @@ Trong kho có:
 | `tao-log.sh` | tạo nhật ký mô phỏng |
 | `bao-cao.sh` | script đếm dòng lỗi (viết ở chương 8; mới tải về chưa có quyền chạy, đúng như trong video) |
 | `backend/`, `web/` | web bán hàng nhỏ MiniShop dùng làm ví dụ (Node.js) |
-| `dap-an/` | `tat-ca.sh` (gõ ở chương 8) và `la-bo.sh` (lời giải bài tập cuối video); thử làm trước khi xem |
+| `dap-an/` | `tat-ca.sh` (gõ ở chương 8) và `dem-loi.sh` (lời giải bài tập cuối video); thử làm trước khi xem |
 
 ## Các lệnh trong video, theo chương
 
@@ -120,7 +120,7 @@ Chương 9 (phím tắt): mũi tên lên (gọi lại lệnh), `Ctrl R` (tìm tr
 
 ## Bài tập cuối video
 
-Viết `la-bo.sh` nhận vào một thư mục chứa nhật ký (như `logs`) rồi in hai con số: có bao nhiêu tệp `.log`, và tổng cộng bao nhiêu dòng ERROR. Với thư mục `logs/` chuẩn từ `tao-log.sh`, kết quả đúng là **2 tệp** và **12 dòng ERROR**. Lời giải để ở `dap-an/la-bo.sh`.
+Viết `dem-loi.sh` nhận vào một thư mục chứa nhật ký (như `logs`) rồi in hai con số: có bao nhiêu tệp `.log`, và tổng cộng bao nhiêu dòng ERROR. Với thư mục `logs/` chuẩn từ `tao-log.sh`, kết quả đúng là **2 tệp** và **12 dòng ERROR**. Lời giải để ở `dap-an/dem-loi.sh`.
 
 ## Lưu ý an toàn
 
