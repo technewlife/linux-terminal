@@ -1,6 +1,6 @@
 # Linux và Terminal: thư mục thực hành
 
-Mã đi kèm video **"Linux là gì? Dùng Terminal tìm 10 lỗi trong 100.000 dòng log"** của kênh TechNewLife (https://www.youtube.com/@TechNewLife?sub_confirmation=1).
+Mã đi kèm video **"Linux là gì? Dùng Terminal tìm 10 dòng lỗi giữa 100.000 dòng log"** của kênh TechNewLife (https://www.youtube.com/@TechNewLife?sub_confirmation=1).
 
 Trong video, mình điều tra một ca lỗi thanh toán trên nhật ký 100.000 dòng, và học Linux qua từng bước của ca đó. Thư mục này là chỗ để bạn làm lại đúng như vậy.
 
